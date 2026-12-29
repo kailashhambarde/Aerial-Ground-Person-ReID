@@ -95,3 +95,10 @@ For datasets such as **DetReIDX**, same-session and cross-session retrieval answ
 
 > [!TIP]
 > Ready to submit a result? Use the [benchmark result issue template](https://github.com/kailashhambarde/Aerial-Ground-Person-ReID/issues/new/choose) and check the [leaderboard rules](../leaderboards/README.md).
+
+## Dataset versions and selective retrieval
+
+- VReID-XFD is a subset of DetReIDX. Report the challenge split and direction explicitly and avoid treating the two as independent datasets.
+- WHU-MARS-2337 and WHU-MARS-1000 use different identity sets. Record the version and whether evaluation is any-scenario, aerial-ground, visible-infrared or multimodal.
+- For abstention, fit confidence and choose thresholds on held-out identities. Report coverage and error separately for A2G and G2A, plus a risk-coverage curve. Empirical calibration alone does not establish a risk guarantee. See [Calibration-Guided Abstention](https://arxiv.org/abs/2612.09928).
+- For RGB/IR fusion, state whether paired modalities are available at test time and how missing inputs are handled. See [ODE-Fusion](https://ieeexplore.ieee.org/abstract/document/11538149).
