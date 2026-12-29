@@ -136,3 +136,14 @@ See the [Foundation-Model Baselines](foundation_models.md) plan for the reportin
 
 > [!TIP]
 > Think a family is missing or a method is filed wrong? Open a [paper issue](https://github.com/kailashhambarde/Aerial-Ground-Person-ReID/issues/new/choose) — taxonomy updates are welcome.
+
+## Recent directions
+
+| Direction | Examples | What to check |
+|---|---|---|
+| Causal view debiasing | [VIR-ReID](https://ieeexplore.ieee.org/abstract/document/11657523) | Whether view-specific components contain identity cues. |
+| Prompt-based alignment | [MVP](https://ieeexplore.ieee.org/abstract/document/11692661/), [ProAlign](https://arxiv.org/abs/2611.04980) | Separate positional alignment from semantic or prototype alignment. |
+| 3D representations | [VR3D](https://arxiv.org/abs/2608.02598), [3D-LENS](https://arxiv.org/abs/2604.26520) | Distinguish feature fusion from novel-view synthesis. |
+| Continuous feature transport | [Flow-ReID](https://arxiv.org/abs/2612.24355) | Evaluate the cost and benefit of iterative alignment. |
+| Selective retrieval | [Calibration-Guided Abstention](https://arxiv.org/abs/2612.09928) | Report coverage and error by direction on held-out identities. |
+| Temporal multimodal fusion | [ODE-Fusion](https://ieeexplore.ieee.org/abstract/document/11538149) | Specify RGB/IR pairing and missing-modality assumptions. |
