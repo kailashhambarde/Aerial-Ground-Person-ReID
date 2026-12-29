@@ -22,11 +22,11 @@ GROUPS = [
 ]
 
 TAXONOMY = [
-    ("View-invariant representation", ["VDT", "VIF-AGReID"]),
-    ("View-aware representation", ["ViSA", "HiHR"]),
-    ("Geometry & spatial alignment", ["GSAlign", "GeoReID", "3D-LENS"]),
-    ("Semantic & vision-language alignment", ["SeCap", "ViSA", "HiHR"]),
-    ("Temporal & video modeling", ["AG-VPReID-Net", "DFGS + uncertainty fusion", "EAGLE-ReID"]),
+    ("View-invariant representation", ["VDT", "VIF-AGReID", "VIR-ReID", "Flow-ReID"]),
+    ("View-aware representation", ["ViSA", "HiHR", "MVP", "ProAlign"]),
+    ("Geometry & spatial alignment", ["GSAlign", "GeoReID", "3D-LENS", "VR3D", "ProAlign"]),
+    ("Semantic & vision-language alignment", ["SeCap", "ViSA", "HiHR", "MVP"]),
+    ("Temporal & video modeling", ["AG-VPReID-Net", "DFGS + uncertainty fusion", "EAGLE-ReID", "ODE-Fusion"]),
     ("Extreme-distance ReID", ["DetReIDX baselines"]),
     ("Multimodal / any-scenario ReID", ["UAD", "AG-VPReID.VIR"]),
     ("Single-view & domain-generalized", ["3D-LENS"]),
@@ -387,7 +387,7 @@ def hero(papers, datasets):
 <span class="chip"><b>{with_code}</b> with code</span>
 <span class="chip"><b>{peer}</b> peer-reviewed</span>
 <span class="chip"><b>{dn}</b> datasets</span>
-<span class="chip"><b>{total_ids:,}</b> identities</span>
+<span class="chip"><b>{total_ids:,}</b> summed IDs (may overlap)</span>
 <span class="chip"><b>{video}</b> video benchmarks</span>
 </div>
 <input id="search" type="search" aria-label="Filter papers, datasets and taxonomy" placeholder="Filter everything — try “CVPR”, “video”, “prompt”, “Vehicle”" autocomplete="off">

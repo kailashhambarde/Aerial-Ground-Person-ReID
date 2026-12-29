@@ -108,13 +108,13 @@ datasets:
     images: null
     tracklets: null
     frames: null
-    boxes: 12600000
+    boxes: null
     platforms: [UAV, DSLR, ground]
     modalities: [RGB]
     video: true
     altitude_m: "5.8-120"
     distance_m: "10-120"
-    notes: "Multi-session stress test; 18 UAV viewpoints; detection, tracking, ReID, search and action annotations."
+    notes: "Multi-session stress test; official project reports over 13 million bounding boxes and 18 UAV viewpoints. Detection, tracking, ReID, search and action annotations. VReID-XFD is a derived subset."
     source: https://www.it.ubi.pt/DetReIDX/
     download: https://github.com/kailashhambarde/DetReIDX/tree/main
 
@@ -148,15 +148,15 @@ datasets:
     video: false
     altitude_m: null
     distance_m: null
-    notes: "Any-scenario ReID benchmark spanning day/night, seasons and weather."
+    notes: "Any-scenario RGB/NIR/TIR benchmark spanning day/night, seasons and weather. Non-commercial academic access requires a signed agreement via the official repository. WHU-MARS-1000 is a subset of WHU-MARS-2337."
     source: https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_WHU-MARS_A_Multispectral_Aerial-Ground_Benchmark_Towards_Any-Scenario_Person_Re-Identification_CVPR_2026_paper.html
-    download: null
+    download: https://github.com/msm8976/WHU-MARS
 
   - name: CP2108
     year: 2026
-    category: Image.Person
-    identities: null
-    images: null
+    category: Text.Person
+    identities: 2108
+    images: 142817
     tracklets: null
     frames: null
     boxes: null
@@ -165,7 +165,7 @@ datasets:
     video: false
     altitude_m: null
     distance_m: null
-    notes: "Large-scale text-aerial person retrieval benchmark introduced with SVPR-ReID."
+    notes: "Aerial-ground person benchmark with 22 attributes per identity, introduced with SVPR-ReID."
     source: https://ojs.aaai.org/index.php/AAAI/article/view/38339
     download: https://github.com/ahu-xhao/SVPR-ReID
 
@@ -219,3 +219,20 @@ datasets:
     notes: "Text-based aerial pedestrian retrieval dataset introduced with AEA-FIRM."
     source: https://ieeexplore.ieee.org/document/11072214
     download: https://drive.google.com/file/d/1YYIpBDoJzTIwYRlpWUqEHmpo5GK05S_W/view
+
+  - name: VReID-XFD
+    year: 2026
+    category: Video.Person
+    identities: 371
+    images: null
+    tracklets: 11288
+    frames: 11750000
+    boxes: null
+    platforms: [UAV, DSLR, ground]
+    modalities: [RGB]
+    video: true
+    altitude_m: "5.8-120"
+    distance_m: "10-120"
+    notes: "Derived from DetReIDX; frame count is approximate. Challenge protocols include A2A, A2G and G2A with identity-disjoint splits. Do not sum identities with the parent dataset."
+    source: https://openaccess.thecvf.com/content/WACV2026W/VReID-XFD/papers/Hambarde_VReID-XFD_Video-based_Person_Re-identification_at_Extreme_Far_Distance_Challenge_Results_WACVW_2026_paper.pdf
+    download: https://www.it.ubi.pt/DetReIDX/

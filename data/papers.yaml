@@ -88,8 +88,8 @@ papers:
     datasets: []
     paper: https://arxiv.org/abs/2503.23722
     code: null
-    status: preprint
-    verified_on: 2026-08-18
+    status: peer-reviewed
+    verified_on: 2026-12-29
 
   - id: dtst-2025
     method: DTST
@@ -172,12 +172,12 @@ papers:
   - id: georeid-2026
     method: GeoReID
     year: 2026
-    venue: arXiv
+    venue: IEEE T-IFS
     title: "Rectifying Geometry-Induced Similarity Distortions for Real-World Aerial-Ground Person Re-Identification"
     task: image-ag-reid
     categories: [geometry-conditioning, attention, similarity-rectification, prompt-learning]
     datasets: [CARGO, AG-ReID.v2, LAGPeR, DetReIDX]
-    paper: https://arxiv.org/abs/2601.21405
+    paper: https://doi.org/10.1109/TIFS.2026.3744610
     code: https://github.com/kailashhambarde/GeoReID
     status: preprint
     verified_on: 2026-08-18
@@ -191,9 +191,9 @@ papers:
     categories: [view-aware-learning, semantic-alignment, local-reasoning]
     datasets: [AG-ReID.v2, CARGO, LAGPeR]
     paper: https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_View-Aware_Semantic_Alignment_for_Aerial-Ground_Person_Re-Identification_CVPR_2026_paper.html
-    code: null
+    code: https://github.com/Cat-Zero/ViSA
     status: peer-reviewed
-    verified_on: 2026-08-18
+    verified_on: 2026-12-29
 
   - id: hihr-2026
     method: HiHR
@@ -539,3 +539,127 @@ papers:
     code: null
     status: peer-reviewed
     verified_on: 2026-08-18
+
+  - id: vir-reid-2026
+    method: VIR-ReID
+    year: 2026
+    venue: IEEE TMM
+    title: 'VIR-ReID: Learning View-Invariant Representations for Aerial-Ground Person Re-Identification'
+    task: image-ag-reid
+    categories:
+    - view-invariant-learning
+    - causal-debiasing
+    - feature-decomposition
+    datasets:
+    - CARGO
+    - AG-ReID
+    - AG-ReID.v2
+    paper: https://ieeexplore.ieee.org/abstract/document/11657523
+    code: null
+    status: peer-reviewed
+    verified_on: '2026-12-29'
+
+  - id: mvp-2026
+    method: MVP
+    year: 2026
+    venue: IEEE TMM
+    title: 'MVP: Mapping View-Bias With Prompts for Aerial-Ground Person Re-Identification'
+    task: image-ag-reid
+    categories:
+    - prompt-learning
+    - vision-language
+    - view-aware-learning
+    datasets:
+    - CARGO
+    - AG-ReID
+    - AG-ReID.v2
+    - LAGPeR
+    paper: https://ieeexplore.ieee.org/abstract/document/11692661/
+    code: null
+    status: peer-reviewed
+    verified_on: '2026-12-29'
+
+  - id: vr3d-2026
+    method: VR3D
+    year: 2026
+    venue: arXiv
+    title: 'VR3D: View-Robust 3D Representation Learning for Aerial-Ground Person Re-Identification'
+    task: image-ag-reid
+    categories:
+    - 3d-reconstruction
+    - geometry-conditioning
+    - feature-fusion
+    datasets:
+    - CARGO
+    paper: https://arxiv.org/abs/2608.02598
+    code: null
+    status: preprint
+    verified_on: '2026-12-29'
+
+  - id: proalign-2026
+    method: ProAlign
+    year: 2026
+    venue: NeurIPS
+    title: 'ProAlign: Progressive Positional and Prototype-Guided Alignment for Aerial-Ground Person Re-Identification'
+    task: image-ag-reid
+    categories:
+    - positional-alignment
+    - prototype-learning
+    - semantic-alignment
+    datasets:
+    - CARGO
+    paper: https://arxiv.org/abs/2611.04980
+    code: null
+    status: peer-reviewed
+    verified_on: '2026-12-29'
+
+  - id: flow-reid-2026
+    method: Flow-ReID
+    year: 2026
+    venue: arXiv
+    title: 'Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification'
+    task: image-ag-reid
+    categories:
+    - flow-matching
+    - feature-decomposition
+    - view-aware-learning
+    datasets: []
+    paper: https://arxiv.org/abs/2612.24355
+    code: null
+    status: preprint
+    verified_on: '2026-12-29'
+
+  - id: calibration-abstention-2026
+    method: Calibration-Guided Abstention
+    year: 2026
+    venue: arXiv
+    title: Calibration-Guided Abstention for Aerial-Ground Person Re-Identification
+    task: image-ag-reid
+    categories:
+    - uncertainty
+    - selective-prediction
+    - evaluation
+    datasets:
+    - AG-ReID
+    - AG-ReID.v2
+    paper: https://arxiv.org/abs/2612.09928
+    code: https://github.com/MdRashidunnabi/calibration-guided-abstention
+    status: preprint
+    verified_on: '2026-12-29'
+
+  - id: ode-fusion-2026
+    method: ODE-Fusion
+    year: 2026
+    venue: IEEE T-BIOM
+    title: Aerial-Ground Video-Based Person Re-Identification With Neural ODE-Enhanced Fusion
+    task: video-ag-reid
+    categories:
+    - neural-ode
+    - multimodal-fusion
+    - temporal-learning
+    datasets:
+    - AG-VPReID.VIR
+    paper: https://ieeexplore.ieee.org/abstract/document/11538149
+    code: null
+    status: peer-reviewed
+    verified_on: '2026-12-29'

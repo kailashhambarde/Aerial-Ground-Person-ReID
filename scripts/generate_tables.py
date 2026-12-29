@@ -1,5 +1,6 @@
 from pathlib import Path
 import argparse
+import re
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -157,6 +158,16 @@ def apply_readme(papers, datasets):
     """Inject full tables into README.md between marker comments, keeping hand-written prose intact."""
     path = ROOT / "README.md"
     text = path.read_text(encoding="utf-8")
+    peer = sum(p.get("status") == "peer-reviewed" for p in papers)
+    preprints = sum(p.get("status") == "preprint" for p in papers)
+    stats = {
+        "Papers tracked": f"**{len(papers)}** ({peer} peer-reviewed, {preprints} preprints)",
+        "Methods with public code": f"**{sum(bool(p.get('code')) for p in papers)}**",
+        "Datasets catalogued": f"**{len(datasets)}**",
+        "Total identities covered": "Overlapping datasets; see individual records",
+    }
+    for label, value in stats.items():
+        text = re.sub(r"(?m)^\| " + re.escape(label) + r" \|[^\n]*", f"| {label} | {value} |", text)
     blocks = {"PAPERS": papers_tables_md(papers).strip("\n"), "DATASETS": datasets_table_md(datasets).strip("\n")}
     for marker, block in blocks.items():
         start, end = f"<!-- {marker}:START -->", f"<!-- {marker}:END -->"
