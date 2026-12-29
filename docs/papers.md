@@ -4,22 +4,28 @@
 > **Generated file — edit [`data/papers.yaml`](../data/papers.yaml), not this table.**
 > Tables are rebuilt by [`scripts/generate_tables.py`](../scripts/generate_tables.py) (locally or by CI).
 
-**41 papers tracked** · **20 with public code** · **38 peer-reviewed** · **3 preprints**
+**48 papers tracked** · **22 with public code** · **43 peer-reviewed** · **5 preprints**
 
 ### Image-based Person AG-ReID
 
 | Conference / Journal | Method | Title | Resources |
 | :------------------- | :----- | :----- | :--------- |
 | **ECCV 2026** | **3D-LENS** | 3D-LENS: A 3D Lifting-based Elevated Novel-view Synthesis method for Single-View Aerial-Ground Re-Identification | [Paper](https://arxiv.org/abs/2604.26520) · [Code](https://github.com/TurtleSmoke/3D-LENS) |
+| **arXiv 2026** | **Calibration-Guided Abstention** | Calibration-Guided Abstention for Aerial-Ground Person Re-Identification | [Paper](https://arxiv.org/abs/2612.09928) · [Code](https://github.com/MdRashidunnabi/calibration-guided-abstention) |
 | **CVPR 2026** | **CFAN** | Cross-modal Fuzzy Alignment Network for Text-Aerial Person Retrieval and A Large-scale Benchmark | [Paper](https://arxiv.org/abs/2603.20721) |
-| **arXiv 2026** | **GeoReID** | Rectifying Geometry-Induced Similarity Distortions for Real-World Aerial-Ground Person Re-Identification | [Paper](https://arxiv.org/abs/2601.21405) · [Code](https://github.com/kailashhambarde/GeoReID) |
+| **arXiv 2026** | **Flow-ReID** | Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification | [Paper](https://arxiv.org/abs/2612.24355) |
+| **IEEE T-IFS 2026** | **GeoReID** | Rectifying Geometry-Induced Similarity Distortions for Real-World Aerial-Ground Person Re-Identification | [Paper](https://doi.org/10.1109/TIFS.2026.3744610) · [Code](https://github.com/kailashhambarde/GeoReID) |
 | **PRCV 2026** | **GLPSG** | Global-local prompts-driven semantic guidance for aerial-ground person re-identification | [Paper](https://link.springer.com/chapter/10.1007/978-981-95-5755-4_7) |
 | **ECCV 2026** | **HiHR** | Hierarchical Hyperbolic Representation for Aerial-Ground Person Re-Identification | [Paper](https://arxiv.org/abs/2607.09186) · [Code](https://github.com/YangQiWei3/HiHR) |
+| **IEEE TMM 2026** | **MVP** | MVP: Mapping View-Bias With Prompts for Aerial-Ground Person Re-Identification | [Paper](https://ieeexplore.ieee.org/abstract/document/11692661/) |
+| **NeurIPS 2026** | **ProAlign** | ProAlign: Progressive Positional and Prototype-Guided Alignment for Aerial-Ground Person Re-Identification | [Paper](https://arxiv.org/abs/2611.04980) |
 | **IEEE TIP 2026** | **SD-ReID** | View-aware Stable Diffusion for Aerial-Ground Person Re-Identification | [Paper](https://arxiv.org/abs/2504.09549) · [Code](https://github.com/924973292/SD-ReID) |
 | **AAAI 2026** | **SVPR-ReID** | Semantic-Driven Visual Progressive Refinement for Aerial-Ground Person ReID: A Challenging Large-Scale Benchmark | [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/38339) |
 | **AAAI 2026** | **TAG-CLIP** | Text-based Aerial-Ground Object Retrieval | [Paper](https://arxiv.org/pdf/2511.08369) · [Code](https://github.com/Flame-Chasers/TAG-PR) |
 | **CVPR 2026** | **UAD** | WHU-MARS: A Multispectral Aerial-Ground Benchmark Towards Any-Scenario Person Re-Identification | [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_WHU-MARS_A_Multispectral_Aerial-Ground_Benchmark_Towards_Any-Scenario_Person_Re-Identification_CVPR_2026_paper.html) |
-| **CVPR 2026** | **ViSA** | View-Aware Semantic Alignment for Aerial-Ground Person Re-Identification | [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_View-Aware_Semantic_Alignment_for_Aerial-Ground_Person_Re-Identification_CVPR_2026_paper.html) |
+| **IEEE TMM 2026** | **VIR-ReID** | VIR-ReID: Learning View-Invariant Representations for Aerial-Ground Person Re-Identification | [Paper](https://ieeexplore.ieee.org/abstract/document/11657523) |
+| **CVPR 2026** | **ViSA** | View-Aware Semantic Alignment for Aerial-Ground Person Re-Identification | [Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_View-Aware_Semantic_Alignment_for_Aerial-Ground_Person_Re-Identification_CVPR_2026_paper.html) · [Code](https://github.com/Cat-Zero/ViSA) |
+| **arXiv 2026** | **VR3D** | VR3D: View-Robust 3D Representation Learning for Aerial-Ground Person Re-Identification | [Paper](https://arxiv.org/abs/2608.02598) |
 | **ACM TOMM 2025** | **CVAF** | A CLIP-Based View-Consistent Alignment Framework for Aerial-Ground Person Re-Identification | [Paper](https://dl.acm.org/doi/pdf/10.1145/3785482) |
 | **ICME 2025** | **DTST** | Dynamic Token Selective Transformer for Aerial-Ground Person Re-Identification | [Paper](https://yuhaiw.github.io/DTS-AGPReID/ICMEYuhai.pdf) · [Code](https://github.com/YuhaiW/reidselecttoken) |
 | **NeurIPS 2025** | **GSAlign** | Geometric and Semantic Alignment Network for Aerial-Ground Person Re-Identification | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/86c17de05579cde52025f9984e6e2ebb-Abstract-Conference.html) · [Code](https://github.com/stone96123/GSAlign) |
@@ -48,6 +54,7 @@
 | **IEEE T-BIOM 2026** | **DetReIDX baselines** | DetReIDX: A Stress-Test Dataset for Real-World UAV-Based Person Recognition | [Paper](https://arxiv.org/abs/2505.04793) · [Code](https://www.it.ubi.pt/DetReIDX/) |
 | **WACV Workshops 2026** | **DFGS + uncertainty fusion** | Enhancing Aerial-Ground Video Person Re-Identification via DFGS-Guided CLIP Sampling and Inference-Time Uncertainty-Aware Fusion | [Paper](https://openaccess.thecvf.com/content/WACV2026W/VReID-XFD/html/Nguyen_Enhancing_Aerial-Ground_Video_Person_Re-Identification_via_DFGS-Guided_CLIP_Sampling_and_WACVW_2026_paper.html) |
 | **WACV Workshops 2026** | **EAGLE-ReID** | EAGLE-ReID: Strategic Alignment and Delta Consistency for Extreme Far-Distance Aerial-Ground Re-Identification | [Paper](https://openaccess.thecvf.com/content/WACV2026W/VReID-XFD/html/Kang_EAGLE-ReID_Strategic_Alignment_and_Delta_Consistency_for_Extreme_Far-Distance_Aerial-Ground_WACVW_2026_paper.html) |
+| **IEEE T-BIOM 2026** | **ODE-Fusion** | Aerial-Ground Video-Based Person Re-Identification With Neural ODE-Enhanced Fusion | [Paper](https://ieeexplore.ieee.org/abstract/document/11538149) |
 | **WACV Workshops 2026** | **S3-CLIP** | Video Super Resolution for Person-ReID | [Paper](https://arxiv.org/abs/2601.08807) · [Code](https://github.com/TomasDelaney/S3-CLIP) |
 | **WACV Workshops 2026** | **SAS-VPReID** | A Scale-Adaptive Framework with Shape Priors for Video-based Person Re-Identification at Extreme Far Distances | [Paper](https://arxiv.org/pdf/2601.05535) · [Code](https://github.com/YangQiWei3/SAS-VPReID) |
 | **CVPR 2025** | **AG-VPReID-Net** | AG-VPReID: A Challenging Large-Scale Benchmark for Aerial-Ground Video-based Person Re-Identification | [Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Nguyen_AG-VPReID_A_Challenging_Large-Scale_Benchmark_for_Aerial-Ground_Video-based_Person_Re-Identification_CVPR_2025_paper.html) · [Code](https://github.com/agvpreid25/AG-VPReID-Net) |
